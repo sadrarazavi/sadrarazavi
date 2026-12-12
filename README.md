@@ -1,5 +1,7 @@
 <!-- Profile README | Sadra Razavi Zadeh -->
-
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Sadra Razavi Zadeh - Multi-disciplinary Developer">
+</p>
 <div align="center">
 
 # Sadra Razavi Zadeh
