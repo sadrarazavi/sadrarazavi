@@ -1,66 +1,77 @@
+<!-- Profile README | Sadra Razavi Zadeh -->
 
-<h1 align="center">Hey, I'm Sadra 👋</h1>
+<div align="center">
 
-<h3 align="center">
-  Multi-disciplinary Developer
-</h3>
+# Sadra Razavi Zadeh
 
-<p align="center">
-  Building meaningful digital experiences
-  through code, creativity, and intelligent systems.
-</p>
+### Multi-disciplinary Developer · Creative Technologist
 
-<p align="center">
-  <a href="https://sadrarazavi.ir">
-    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-b6ff4a?style=for-the-badge&logo=googlechrome&logoColor=07070b" />
-  </a>
-</p>
+I build digital experiences where **software, intelligent systems, and creativity** meet.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-sadrarazavi.ir-b6ff4a?style=for-the-badge&logo=googlechrome&logoColor=07070b)](https://sadrarazavi.ir)
+
+</div>
 
 ---
 
-### About Me
+## About
 
-I'm Sadra Razavi Zadeh, a developer interested in
-building useful products at the intersection of
-technology, creativity, and innovation.
+I'm Sadra, a developer and creative practitioner interested in turning ideas into useful digital products.
 
-My interests include:
+My work and learning span several connected areas:
 
-- 🌐 Full-Stack Web Development
-- 🤖 Artificial Intelligence & Machine Learning
-- 📱 Android Development with Kotlin
-- 🧪 Technology Experiments & Research
-- ✍️ Creative Writing and Digital Content
+- **Web Development** — building websites and web applications.
+- **Artificial Intelligence** — exploring practical AI and machine-learning applications.
+- **Android Development** — developing mobile experiences with Kotlin.
+- **Creative Technology** — combining code, design, visual storytelling, and content.
+- **Research & Writing** — exploring ideas across technology, art, and creativity.
 
-### Tech Stack
+I enjoy learning by building, experimenting, and improving projects step by step.
 
-**Languages & Development**
+## Areas I'm Exploring
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+| Area | Current interests |
+|---|---|
+| Web | Full-stack development, product design, and web experiences |
+| AI & ML | Python, applied machine learning, and AI-powered tools |
+| Mobile | Android development with Kotlin |
+| Creative | Motion design, photography, editing, and digital storytelling |
+| Research | Technology, art, and interdisciplinary ideas |
 
-**AI & Creative Tools**
+## Tools & Technologies
 
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-102230?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
 
-### Current Focus
+*This list reflects technologies I work with or am actively exploring—not a claim of equal proficiency in every tool.*
 
-- Building practical AI-powered applications.
-- Improving software architecture and development skills.
-- Exploring open-source technologies.
-- Learning and contributing to developer communities.
+## What I'm Working Toward
 
-### Beyond Code
+- Building and documenting original projects.
+- Developing practical AI-powered applications.
+- Strengthening software engineering and Git workflows.
+- Learning from and contributing to open-source projects.
+- Connecting technology with art, design, and research.
 
-I believe technology is not just about writing code.
-It's also about ideas, creativity, and solving meaningful problems.
+## Beyond the Screen
+
+Code is one way to create. I’m also interested in poetry, writing, photography, visual design, and motion.
+
+I believe good technology should be useful, thoughtful, and expressive.
 
 ---
 
-<p align="center">
-  <i>Code × Create × Explore</i>
-</p>
+<div align="center">
+
+**Code × Create × Explore**
+
+[Website](https://sadrarazavi.ir) · [GitHub](https://github.com/sadrarazavi)
+
+</div>
